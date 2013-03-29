@@ -1,5 +1,3 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Server               | Version  | Works ? | URL pattern |             |
+| -------------------- |:--------:| -------:| -----------:|
+| Davical              | 1.1.1    |   Y     | http(s)://xxx.xxx.xxx/davical.php/user_name/home | 
