@@ -1,3 +1,3 @@
 Welcome to the AndroidCaldavSyncAdapater wiki!
 
-[Server compatibility list](ServerCompatibility)
+[Server compatibility list](Server-Compatibility-List)
