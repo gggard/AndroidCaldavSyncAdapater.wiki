@@ -4,3 +4,4 @@
 | Owncloud             | 5.0.0        |   Y     |  http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
 | Baikal               | ?        |   Y     |  http(s)://server/baikal base/cal.php/principals/user_name |
 | Baikal               | 0.2.4    |   Y     |  http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
+| Zimbra               | ?    |   Y     |  http(s)://server/ |
