@@ -5,3 +5,4 @@
 | Baikal               | ?        |   Y     |  http(s)://server/baikal base/cal.php/principals/user_name |
 | Baikal               | 0.2.4    |   Y     |  http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
 | Zimbra               | ?    |   Y     |  http(s)://server/ |
+| SOGo                 | 2.0.7    |   Y     | http(s)://server/SOGo/dav/user_name |
