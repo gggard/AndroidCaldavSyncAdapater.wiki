@@ -6,6 +6,7 @@
 | Baikal               | 0.2.4    |   Y     |  http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
 | Zimbra               | ?    |   Y     |  http(s)://server/ |
 | SOGo                 | 2.0.7    |   Y     | http(s)://server/SOGo/dav/user_name |
+| NAS Synology         | 4.3  | Y | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
