@@ -1,12 +1,15 @@
-| Server               | Version  | Works ? | URL pattern |             
-| -------------------- |:--------:| :------:| -----------|
-| Davical              | 1.1.1    |   Y     | http(s)://xxx.xxx.xxx/caldav.php/user_name | 
-| Owncloud             | 5.0.0        |   Y     |  http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
-| Baikal               | ?        |   Y     |  http(s)://server/baikal base/cal.php/principals/user_name |
-| Baikal               | 0.2.4    |   Y     |  http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
-| Zimbra               | ?    |   Y     |  http(s)://server/ |
-| SOGo                 | 2.0.7    |   Y     | http(s)://server/SOGo/dav/user_name |
-| NAS Synology with DSM | DSM 4.3  | Y | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
+| Server               | Version  | Works with Version  | tested by | URL pattern |
+| -------------------- |:--------:| :------:| ----- | -----------|
+| Baikal               | ?        |   V1.7  | ? | http(s)://server/baikal base/cal.php/principals/user_name |
+| Baikal               | 0.2.4    |   V1.7  | ? | http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
+| Davical              | 1.1.1    |   V1.7  | ? | http(s)://xxx.xxx.xxx/caldav.php/user_name |
+| Google calendar      | current  |   V1.8-alpha-5  | timoberger | https://www.google.com/calendar/dav/my.email.address@google.com/events |
+| NAS Synology with DSM | DSM 4.3 |   V1.7  | ? | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
+| Owncloud             | 5.0.0    |   V1.7  | ? | http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
+| radicale             | 0.8      |   V1.8-alpha-5  | timoberger | http(s)://server/username |
+| SabreDAV             | 1.8.6    |   V1.8-alpha-5  | timoberger | http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
+| SOGo                 | 2.0.7    |   V1.7  | ? | http(s)://server/SOGo/dav/user_name |
+| Zimbra               | ?        |   V1.7  | ? | http(s)://server/ |
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
