@@ -6,8 +6,8 @@
 | Google calendar      | current  |   V1.8-alpha-5  | timoberger | https://www.google.com/calendar/dav/my.email.address@google.com/events |
 | NAS Synology with DSM | DSM 4.3 |   V1.7  | ? | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
 | Owncloud             | 5.0.0    |   V1.7  | ? | http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
-| radicale             | 0.8      |   V1.8-alpha-5  | timoberger | http(s)://server/username |
-| SabreDAV             | 1.8.6    |   V1.8-alpha-5  | timoberger | http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
+| radicale             | 0.8      |   V1.8-alpha-5  | timoberger | http://server/username |
+| SabreDAV             | 1.8.6    |   V1.8-alpha-5  | timoberger | http://server/calendarserver.php/principals/user_name |
 | SOGo                 | 2.0.7    |   V1.7  | ? | http(s)://server/SOGo/dav/user_name |
 | Zimbra               | ?        |   V1.7  | ? | http(s)://server/ |
 
