@@ -9,7 +9,7 @@
 | radicale             | 0.8      |   V1.8  | timoberger | http://server/username |
 | SabreDAV             | 1.8.6    |   V1.8  | timoberger | http://server/calendarserver.php/principals/user_name |
 | SOGo                 | 2.0.7    |   V1.7  | ? | http(s)://server/SOGo/dav/user_name |
-| Zimbra               | 8.0.4    |   V1.8.1 (unreleased) | timoberger | http(s)://server/principals/users/username (note: use your email-address as account name) |
+| Zimbra               | 8.0.4    |   V1.8.1-beta.1 | timoberger | http(s)://server/principals/users/username (note: use your email-address as account name) |
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
