@@ -4,6 +4,7 @@
 | Baikal               | 0.2.4    |   V1.7  | ? | http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
 | Davical              | 1.1.1-2  |   V1.8  | timoberger | http(s)://server/caldav.php/user_name |
 | Google calendar      | current  |   V1.8  | timoberger | https://www.google.com/calendar/dav/my.email.address@google.com/events |
+| iCloud (Apple)       | ?        |   V1.7  | ? | https://pXX-caldav.icloud.com/YY/principal/ (To find `XX` and `YY`, look for `PrincipalURL` key in `~/Library/Calendars/*.caldav/Info.plist`) |
 | NAS Synology with DSM | DSM 4.3 |   V1.7  | ? | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
 | Owncloud             | 5.0.0    |   V1.7  | ? | http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
 | radicale             | 0.8      |   V1.8  | timoberger | http://server:5232/username |
