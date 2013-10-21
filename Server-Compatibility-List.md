@@ -14,7 +14,7 @@
 ### the sync adapter has been tested with the following services with success.
 | Service              | Works with Version  | tested by | URL pattern |
 | -------------------- |:------:| ----- | -----------|
-| [fruux](https://www.fruux.com) | V1.8.1-beta.1 | timoberger | http(s)://dav.fruux.com |
+| [fruux](https://www.fruux.com) | V1.8.1-beta.1 | timoberger | https://dav.fruux.com |
 | [Google calendar](http://www.google.com)      | V1.8  | timoberger | https://www.google.com/calendar/dav/my.email.address@google.com/events |
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
