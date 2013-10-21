@@ -12,6 +12,11 @@
 | SOGo                 | 2.0.7    |   V1.7  | ? | http(s)://server/SOGo/dav/user_name |
 | Zimbra               | 8.0.4    |   V1.8.1-beta.1 | timoberger | http(s)://server/principals/users/username (note: use your email-address as account name) |
 
+### the sync adapter has been tested with the following services with success.
+| Service              | Works with Version  | tested by | URL pattern |
+| -------------------- |:------:| ----- | -----------|
+| https://www.fruux.com | V1.8.1 | timoberger | http(s)://dav.fruux.com |
+
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
 * pass: test
