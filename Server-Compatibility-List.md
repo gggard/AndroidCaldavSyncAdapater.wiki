@@ -2,6 +2,7 @@
 | -------------------- |:--------:| :------:| ----- | -----------|
 | Baikal               | ?        |   V1.7  | ? | http(s)://server/baikal base/cal.php/principals/user_name |
 | Baikal               | 0.2.4    |   V1.7  | ? | http(s)://server/baikal base/cal.php/calendars/user_name/calendars_name/ ("/" At the end of the URL is required)|
+| caldavd (CalendarServer) | ? | V1.8.1-beta.2 | timoberger | http(s)://server/calendars/users/user_name |
 | Davical              | 1.1.1-2  |   V1.8  | timoberger | http(s)://server/caldav.php/user_name |
 | iCloud (Apple)       | ?        |   V1.7  | ? | https://pXX-caldav.icloud.com/YY/principal/ (To find `XX` and `YY`, look for `PrincipalURL` key in `~/Library/Calendars/*.caldav/Info.plist`) |
 | NAS Synology with DSM | DSM 4.3 |   V1.7  | ? | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
