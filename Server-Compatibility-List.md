@@ -17,6 +17,7 @@
 | -------------------- |:------:| ----- | -----------|
 | [![fruux](http://php-caldavsync.rhcloud.com/images/fruux_logo_small.png)](https://www.fruux.com) | V1.8.1-beta.1 | timoberger | https://dav.fruux.com |
 | [Google calendar](http://www.google.com)      | V1.8  | timoberger | https://www.google.com/calendar/dav/my.email.address@google.com/events |
+| iCloud (Apple)       | V1.8.1-beta.2 | timoberger | https://pXX-caldav.icloud.com (To find `XX` set your calendar to 'share public'. There will be the number needed [webcal://p06-calendarws.icloud.com/]) |
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
