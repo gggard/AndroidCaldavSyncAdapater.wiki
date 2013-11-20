@@ -4,3 +4,4 @@ Welcome to the AndroidCaldavSyncAdapater wiki!
 * [Server compatibility list](wiki/Server-Compatibility-List)
 * [2 way sync](wiki/2-way-sync) _Warning_
 * [error messages](wiki/error-messages)
+* [device-specific-problems](wiki/device-specific-problems)
