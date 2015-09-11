@@ -6,6 +6,7 @@
 | Citadel (Calendar) | 8.14 | V1.8.1 | Pidder | https://server/groupdav/Calendar (Only one-way:Android->Calendar)) |
 | CozyCloud (cozy-sync) | git | V1.8.1 | Fab | https://server/public/sync/principals/me |
 | Davical              | 1.1.1-2  |   V1.8  | timoberger | http(s)://server/caldav.php/user_name |
+| Egroupware           | 1.4.003  |   V1.8  | ? | http(s)://server/egroupware/groupdav.php |
 | iCloud (Apple)       | ?        |   V1.7  | ? | https://pXX-caldav.icloud.com/YY/principal/ (To find `XX` and `YY`, look for `PrincipalURL` key in `~/Library/Calendars/*.caldav/Info.plist`) |
 | NAS Synology with DSM | DSM 4.3 |   V1.7  | ? | http(s)://server:5005(6)/caldav_directory/calendar_name/ |
 | Owncloud             | 5.0.0    |   V1.8.1  | xatr0z | http(s)://server/owncloud base/remote.php/caldav/principals/user_name |
