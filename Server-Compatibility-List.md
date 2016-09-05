@@ -25,6 +25,8 @@
 | [posteo.de](https://www.posteo.de)      | V1.8.1  | ketamin | https://posteo.de:8443/calendars/your_posteo_name_without_@posteo.de/default |
 | [fastmail](https://fastmail.com) |V1.8.1| aerosol | https://caldav.messagingengine.com/dav/principals/user/youruser@yourdomain/|
 | [Яндекс](https://calendar.yandex.ru) |V1.8| alexeevdv | https://caldav.yandex.ru|
+| [zoho](https://zoho.com) |V1.8| pratheekms | https://calendar.zoho.com|
+
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
