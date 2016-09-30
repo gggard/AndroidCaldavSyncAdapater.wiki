@@ -26,7 +26,7 @@
 | [fastmail](https://fastmail.com) |V1.8.1| aerosol | https://caldav.messagingengine.com/dav/principals/user/youruser@yourdomain/|
 | [Яндекс](https://calendar.yandex.ru) |V1.8| alexeevdv | https://caldav.yandex.ru|
 | [zoho](https://zoho.com) |V1.8| pratheekms | https://calendar.zoho.com|
-| [Mail.Ru](https://calendar.mail.ru) | V1.8.1 | jn0 | `https://caldav.mail.ru/mail.ru/`_USER_`/` for _USER_`@mail.ru` |
+| [Mail.Ru](https://calendar.mail.ru) | V1.8.1 | jn0 | `https://caldav.mail.ru/mail.ru/`_USER_`/` for _USER_`@mail.ru` (calendars are seen and added, but sync of events is still questionable. and it's /slooow/) |
 
 If you are facing problems with ownCloud, please try to access this calendar on the ownCloud demo site:
 * user: test
